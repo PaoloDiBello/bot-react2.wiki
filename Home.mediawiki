@@ -2,7 +2,7 @@ It's just a simple chat web app created using ReactJS and an older version of Bo
 
 It uses a JSON file that might contain some messages. 
 
-The messages are contained inside of an array. 
+The messages are contained inside of an array, each messages that is being sent is then pushed inside of the array. 
 
 You can simply clone this repository and do npm start to see how the web app that I created looks like in your browser. 
 
