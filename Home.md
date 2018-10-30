@@ -1,0 +1,9 @@
+It's just a simple chat web app created using ReactJS and an older version of Bootstrap. 
+
+It uses a JSON file that might contain some messages. 
+
+The messages are contained inside of an array. 
+
+You can simply clone this repository and do npm start to see how the web app that I created looks like in your browser. 
+
+> It has been replicated based on a mock-up designed by a designer.
